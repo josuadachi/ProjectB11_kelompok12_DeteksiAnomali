@@ -1,0 +1,24 @@
+{
+  "PCA reconstruction": {
+    "n_components": 0.99
+  },
+  "Isolation Forest": {
+    "max_samples": 1024,
+    "max_features": 0.5
+  },
+  "LOF": {
+    "n_neighbors": 35
+  },
+  "One-Class SVM": {
+    "nu": 0.01,
+    "gamma": 0.03
+  },
+  "Autoencoder (MLP)": {
+    "hidden": [
+      16,
+      6,
+      16
+    ],
+    "alpha": 0.0001
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "set_fitur": "CORE",
+  "fitur": [
+    "type_ord",
+    "rpm",
+    "torque",
+    "tool_wear",
+    "temp_diff",
+    "power_w",
+    "wear_torque"
+  ],
+  "hyperparameter": {
+    "LOF": {
+      "n_neighbors": 62,
+      "p": 1
+    },
+    "One-Class SVM": {
+      "nu": 0.002193219235321396,
+      "gamma": 0.007138063715787405
+    },
+    "Isolation Forest": {
+      "n_estimators": 200,
+      "max_samples": 5754,
+      "max_features": 0.5850575489863479
+    }
+  },
+  "tepi_ruang": [
+    "Isolation Forest: max_samples=5754 (rentang 64\u20136000)"
+  ],
+  "seed": 42,
+  "n_trials": 40,
+  "cv_terbaik": {
+    "LOF": 0.5647031413451473,
+    "One-Class SVM": 0.5782880656969728,
+    "Isolation Forest": 0.46889536147657074
+  }
+}

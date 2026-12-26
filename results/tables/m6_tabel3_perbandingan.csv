@@ -1,0 +1,6 @@
+Model,PR_AUC_CV,STD,Terburuk,Latih_ms,Prediksi_us_per_baris,Ukuran_KB,Keputusan
+Ensemble LOF+OCSVM,0.607,0.049,0.544,670.116,47.011,4847.523,MODEL FINAL
+One-Class SVM,0.583,0.051,0.519,15.771,1.704,3.662,tidak dipilih
+LOF,0.562,0.057,0.476,649.168,44.029,4844.517,tidak dipilih
+Isolation Forest,0.466,0.069,0.356,690.926,28.236,38766.276,tidak dipilih
+Z-score maks,0.325,0.055,0.232,5.318,1.154,1.152,baseline

@@ -1,0 +1,23 @@
+{
+  "model_akhir": "Ensemble top-2",
+  "anggota": [
+    "One-Class SVM",
+    "LOF"
+  ],
+  "fitur": "ENG",
+  "skenario": "semi",
+  "uji_mean": {
+    "roc_auc": 0.909,
+    "pr_auc": 0.486,
+    "precision": 0.442,
+    "recall": 0.488,
+    "f1": 0.462
+  },
+  "uji_std": {
+    "roc_auc": 0.016,
+    "pr_auc": 0.066,
+    "precision": 0.047,
+    "recall": 0.081,
+    "f1": 0.052
+  }
+}

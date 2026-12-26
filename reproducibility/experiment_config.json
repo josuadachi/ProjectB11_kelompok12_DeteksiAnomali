@@ -1,0 +1,45 @@
+{
+  "project_id": "B11",
+  "dataset": "data/raw/ai4i2020.csv",
+  "seed": 42,
+  "split_M3_M5": "60/20/20 stratified, seed 42-46",
+  "split_M6_M7": "80% DEV / 20% uji, stratified, seed 42",
+  "cv_tuning": "Stratified 5-fold, seed 42",
+  "cv_perbandingan": "Stratified 5-fold x 3, seed 101-103",
+  "metrik_utama": "PR-AUC",
+  "tuning": {
+    "metode": "Optuna TPE",
+    "trial_per_model": 40
+  },
+  "model_final": {
+    "nama": "Ensemble LOF+OCSVM",
+    "fitur": [
+      "type_ord",
+      "rpm",
+      "torque",
+      "tool_wear",
+      "temp_diff",
+      "power_w",
+      "wear_torque"
+    ],
+    "hyperparameter": {
+      "LOF": {
+        "n_neighbors": 62,
+        "p": 1
+      },
+      "One-Class SVM": {
+        "nu": 0.002193219235321396,
+        "gamma": 0.007138063715787405
+      },
+      "Isolation Forest": {
+        "n_estimators": 200,
+        "max_samples": 5754,
+        "max_features": 0.5850575489863479
+      }
+    },
+    "ambang": 0.8424477720422834,
+    "prior": 0.033875,
+    "seed": 42,
+    "berkas": "models/final_model/model_final.joblib"
+  }
+}

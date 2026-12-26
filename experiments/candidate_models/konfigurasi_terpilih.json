@@ -1,0 +1,9 @@
+{
+  "fitur": "ENG",
+  "skenario": "semi",
+  "shortlist": [
+    "LOF",
+    "One-Class SVM",
+    "Mahalanobis"
+  ]
+}

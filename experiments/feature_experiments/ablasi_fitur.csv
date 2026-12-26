@@ -1,0 +1,7 @@
+model,rata2,std,menang
+Autoencoder (MLP),-0.026,0.042,3/10
+Isolation Forest,0.138,0.032,10/10
+LOF,0.107,0.021,10/10
+Mahalanobis,0.055,0.02,10/10
+One-Class SVM,0.077,0.021,10/10
+PCA reconstruction,-0.032,0.008,0/10
