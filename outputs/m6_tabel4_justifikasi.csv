@@ -1,0 +1,7 @@
+Pertimbangan,Hasil dan alasan
+Performa,"PR-AUC CV 0.607 vs baseline 0.325; kandidat lain One-Class SVM 0.583, LOF 0.562, Isolation Forest 0.466"
+Stabilitas,"STD 0.049 dan lipatan terburuk 0.544; kandidat lain STD One-Class SVM 0.051, LOF 0.057, Isolation Forest 0.069"
+Kompleksitas,"Gabungan dua model, 4 hiperparameter, ukuran 4.7 MB"
+Efisiensi,"Latih 759 ms, prediksi 47 µs per siklus"
+Kesesuaian tujuan,"Dilatih hanya dari siklus normal, sesuai rumusan masalah; dapat menilai satu siklus baru sendirian"
+Keterbatasan,Hiperparameter dan ambang masih butuh sejumlah label pada data validasi; lihat analisis kesalahan di M7

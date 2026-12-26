@@ -1,0 +1,5 @@
+fitur,Isolation Forest,LOF,One-Class SVM,rata-rata
+CORE,0.422,0.543,0.508,0.491
+CORE tanpa type,0.427,0.515,0.518,0.487
+ENG,0.343,0.447,0.453,0.414
+RAW,0.196,0.331,0.325,0.284

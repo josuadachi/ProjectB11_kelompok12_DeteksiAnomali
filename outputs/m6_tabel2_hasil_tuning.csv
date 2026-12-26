@@ -1,0 +1,4 @@
+Model,Best_Parameters,CV_awal,Best_CV,STD,Best_CV_Random
+LOF,"n_neighbors=62, p=1",0.543,0.565,0.024,0.564
+One-Class SVM,"nu=0.002193, gamma=0.007138",0.508,0.578,0.04,0.579
+Isolation Forest,"n_estimators=200, max_samples=5754, max_features=0.5851",0.422,0.469,0.032,0.458

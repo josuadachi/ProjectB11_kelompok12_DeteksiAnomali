@@ -1,0 +1,5 @@
+kasus,uid,rpm,torque,tool_wear,temp_diff,power_w,skor,Δ type_ord,Δ air_temp,Δ proc_temp,Δ rpm,Δ torque,Δ tool_wear
+TP: PWF terdeteksi,4297,2825,5.8,215,8.4,1716,4.34,0.0,0.53,-0.1,-2.9,-9.9,0.35
+TP: OSF terdeteksi,3936,1227,68.2,187,9.0,8763,2.05,-0.36,-0.04,-1.03,-1.69,0.27,0.79
+FN: HDF lolos,3807,1360,44.0,67,8.6,6266,0.24,-0.15,0.19,-0.66,0.28,-0.2,0.07
+FP: alarm palsu,6613,1222,70.0,62,9.0,8958,1.67,0.0,0.17,-0.32,-2.0,-0.61,0.04

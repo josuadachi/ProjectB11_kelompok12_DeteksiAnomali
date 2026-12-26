@@ -1,0 +1,5 @@
+Tahap,PR-AUC data uji
+M3 Baseline Z-score maks,0.312
+M5 Model akhir UTS,0.442
+M6 Model final: Ensemble LOF+OCSVM,0.585
+Batas atas supervised (berlabel),0.893

@@ -1,0 +1,6 @@
+titik_operasi,ambang,alarm,TP,FP,FN,precision,recall
+bawaan (prior × 1),0.842,66,36,30,32,0.545,0.529
+biaya FN = 5 × FP,0.755,89,38,51,30,0.427,0.559
+biaya FN = 10 × FP,0.5,188,53,135,15,0.282,0.779
+biaya FN = 20 × FP,0.5,188,53,135,15,0.282,0.779
+biaya FN = 50 × FP,0.279,396,61,335,7,0.154,0.897

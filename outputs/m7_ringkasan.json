@@ -1,0 +1,79 @@
+{
+  "final": "Ensemble LOF+OCSVM",
+  "SUP6": 0.8932678664603921,
+  "UTS_GAIN": [
+    0.1431126269378344,
+    0.08753666942869263,
+    0.2046621336872216
+  ],
+  "fn_mode": {
+    "TWF": 7,
+    "HDF": 19,
+    "PWF": 1,
+    "OSF": 3,
+    "RNF": 0,
+    "tanpa mode": 2
+  },
+  "AP0": 0.5850892339866766,
+  "FP_NEAR": 17,
+  "FP_N": 30,
+  "base_near": 0.04710144927536232,
+  "ambang": 0.8424477720422834,
+  "tuned": {
+    "LOF": {
+      "n_neighbors": 62,
+      "p": 1
+    },
+    "One-Class SVM": {
+      "nu": 0.002193219235321396,
+      "gamma": 0.007138063715787405
+    },
+    "Isolation Forest": {
+      "n_estimators": 200,
+      "max_samples": 5754,
+      "max_features": 0.5850575489863479
+    }
+  },
+  "cols": [
+    "type_ord",
+    "rpm",
+    "torque",
+    "tool_wear",
+    "temp_diff",
+    "power_w",
+    "wear_torque"
+  ],
+  "edge": [
+    "Isolation Forest: max_samples=5754 (rentang 64\u20136000)"
+  ],
+  "paired": {
+    "One-Class SVM": [
+      0.023224994418103086,
+      0.010614354141012698,
+      15
+    ],
+    "LOF": [
+      0.04441714886948144,
+      0.017412286100201887,
+      15
+    ],
+    "Isolation Forest": [
+      0.14015005165750577,
+      0.036180862548611706,
+      15
+    ],
+    "Z-score maks": [
+      0.2815681534600285,
+      0.04494241232882505,
+      15
+    ]
+  },
+  "split_mean": {
+    "Ensemble LOF+OCSVM": 0.6319080056269767,
+    "Z-score maks": 0.3399054725775744
+  },
+  "split_std": {
+    "Ensemble LOF+OCSVM": 0.061039158627020786,
+    "Z-score maks": 0.06458636550711866
+  }
+}

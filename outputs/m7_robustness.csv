@@ -1,0 +1,20 @@
+jenis,gangguan,pr_auc,recall,precision,alarm
+acuan,tanpa gangguan,0.585,0.529,0.545,66.0
+derau,derau 1% STD semua sensor,0.584,0.515,0.524,66.9
+derau,derau 5% STD semua sensor,0.571,0.519,0.503,70.2
+derau,derau 10% STD semua sensor,0.537,0.534,0.441,82.4
+derau,derau 20% STD semua sensor,0.411,0.584,0.277,143.4
+bias sensor,air_temp bergeser +1 K,0.473,0.809,0.24,229.0
+bias sensor,air_temp bergeser -1 K,0.312,0.456,0.146,212.0
+bias sensor,proc_temp bergeser +1 K,0.312,0.456,0.146,212.0
+bias sensor,proc_temp bergeser -1 K,0.473,0.809,0.24,229.0
+bias sensor,rpm bergeser +50 rpm,0.555,0.529,0.462,78.0
+bias sensor,rpm bergeser -50 rpm,0.567,0.632,0.413,104.0
+bias sensor,torque bergeser +3 Nm,0.586,0.632,0.394,109.0
+bias sensor,torque bergeser -3 Nm,0.381,0.397,0.329,82.0
+bias sensor,kedua suhu naik +3 K (hari panas),0.585,0.529,0.545,66.0
+sensor hilang,air_temp mati (diisi median),0.177,0.441,0.114,264.0
+sensor hilang,proc_temp mati (diisi median),0.133,0.809,0.098,561.0
+sensor hilang,rpm mati (diisi median),0.244,0.721,0.132,371.0
+sensor hilang,torque mati (diisi median),0.167,0.544,0.113,326.0
+sensor hilang,tool_wear mati (diisi median),0.478,0.294,0.8,25.0
