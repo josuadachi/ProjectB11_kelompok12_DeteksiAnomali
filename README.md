@@ -4,8 +4,9 @@ Deteksi anomali pada proses pemesinan (milling). Model belajar dari siklus produ
 
 - **Project ID:** B11
 - **Kelompok:** 12
-- **Kelas:** [isi kelas]
-- **Anggota:** 231112624 – Josua Christian Dachi
+- **Kelas:** [IF B Pagi]
+- **Anggota:** 231112624 – Josua Christian Dachi 
+
 
 ## Hasil utama
 
